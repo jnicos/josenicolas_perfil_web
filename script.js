@@ -140,10 +140,10 @@ const EN = {
   "exp.2.text":  "Use tools such as Visual Studio Code, Figma, and artificial intelligence tools for guidance and troubleshooting, while also applying these throughout the project's documentation.",
 
   "portfolio.title": "Projects",
-  "project.1.title": "[Project name]",
-  "project.1.text":  "[Technologies used]",
-  "project.2.title": "[Project name]",
-  "project.2.text":  "[Technologies used]",
+  "project.1.title": "The floor is lava",
+  "project.1.text":  "Gdevelop",
+  "project.2.title": "F&F",
+  "project.2.text":  "HTML, CSS, JS, FIGMA",
   "project.3.title": "[Project name]",
   "project.3.text":  "[Technologies used]",
 
