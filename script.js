@@ -67,7 +67,7 @@ const ES = {
 
   "portfolio.title": "Proyectos",
   "project.1.title": "the floor is lava",
-  "project.1.text":  "[Tecnologías usadas]",
+  "project.1.text":  "Gdevelop",
   "project.2.title": "[Nombre del proyecto]",
   "project.2.text":  "[Tecnologías usadas]",
   "project.3.title": "[Nombre del proyecto]",
