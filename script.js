@@ -60,13 +60,13 @@ const ES = {
   "edu.2.title": "3 semestres en UNIESPINAL",
   "edu.2.text":  "aprendi desde lo mas esencial como lo són los valores hasta cosas tan a fin a mi carrera tales como el conocimiento necesario para poder crear y sostener una pagina web, como se gestiona la misma y atraves de esto conocer muchisimo mas de la programación web.",
 
-  "exp.1.title": "[Rol o tipo de proyecto]",
-  "exp.1.text":  "[Qué hiciste, con qué herramientas y qué resultado tuvo.]",
-  "exp.2.title": "[Rol o tipo de proyecto]",
-  "exp.2.text":  "[Qué hiciste, con qué herramientas y qué resultado tuvo.]",
+  "exp.1.title": "proyecto de grado F&F",
+  "exp.1.text":  "Lo que llegue a hacer haciendo este proyecto fue aplicar todo el conocimiento recibido y llevarlo al siguiente nivel crando un proyecto el cual tuviera lo necesario y justo como tecnico aprobando los filtros y criterios necesarios para un proyecto.",
+  "exp.2.title": "el rol que asumi dentro del proyecto fue ser programador backend y frontend",
+  "exp.2.text":  "utilize herramientas tales como visual studio code, figma, herramientas de inteligencia artificial para asesoramiento y resolución de dudas aplicando tambien todo estos en la documentación del mismo proyecto.",
 
   "portfolio.title": "Proyectos",
-  "project.1.title": "[Nombre del proyecto]",
+  "project.1.title": "the floor is lava",
   "project.1.text":  "[Tecnologías usadas]",
   "project.2.title": "[Nombre del proyecto]",
   "project.2.text":  "[Tecnologías usadas]",
@@ -130,14 +130,14 @@ const EN = {
   "resume.experience": "Experience",
 
   "edu.1.title": "Professional Technician in Web Programming",
-  "edu.1.text":  "[One or two sentences about what you are learning and what you can do now.]",
-  "edu.2.title": "[Course or certificate]",
-  "edu.2.text":  "[What you learned and how you use it.]",
+  "edu.1.text":  "I have been learning HTML, CSS, and JavaScript for web page creation; additionally, I am familiar with the Java programming language, including related concepts such as loops.",
+  "edu.2.title": "3 semesters in UNIESPINAL",
+  "edu.2.text":  "I learned everything from the most fundamental aspects—such as values—to topics directly relevant to my career, including the knowledge required to create and maintain a website, how to manage one, and, through this process, gaining a much deeper understanding of web programming.",
 
-  "exp.1.title": "[Role or type of project]",
-  "exp.1.text":  "[What you did, which tools you used, and what the result was.]",
-  "exp.2.title": "[Role or type of project]",
-  "exp.2.text":  "[What you did, which tools you used, and what the result was.]",
+  "exp.1.title": "F&F graduation project",
+  "exp.1.text":  "Through this project, I was able to apply all the knowledge I had acquired and take it to the next level by developing a project that met all the necessary technical requirements, successfully passing the required filters and criteria.",
+  "exp.2.title": "The role I took on within the project was that of a backend and frontend programmer.",
+  "exp.2.text":  "Use tools such as Visual Studio Code, Figma, and artificial intelligence tools for guidance and troubleshooting, while also applying these throughout the project's documentation.",
 
   "portfolio.title": "Projects",
   "project.1.title": "[Project name]",
@@ -152,7 +152,7 @@ const EN = {
   "contact.emailLabel":    "Email",
   "contact.linkedinValue": "[Your professional profile]",
 
-  "footer.note": "[Your name] · Professional Technician in Web Programming · UniEspinal"
+  "footer.note": " Jose Rodriguez · Professional Technician in Web Programming · UniEspinal"
 };
 
 
